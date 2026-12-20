@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study S2)",
-  "description": "This dataset contains EEG recordings from 24 healthy participants in Study S2 of the bigP3BCI collection. Participants used a P300-based speller with a 9x8 grid and a house/tool stimulus paradigm. Data were recorded from 32 channels at 256 Hz and annotated with HED tags for target and non-target events. It is a MOABB-derived version of the PhysioNet bigP3BCI release.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 32 channels using a standard 10-20 montage at a 256 Hz sampling rate. Participants performed a P300 speller task on a 9x8 character grid with calibration followed by online testing with feedback. Events were labeled Target or NonTarget, with epochs spanning 0 to 1.0 s.",
+  "description": "This dataset contains EEG recordings from 24 healthy participants in Study S2 of bigP3BCI, a large open P300-based brain-computer interface collection. Participants used a 9x8 speller grid with a house/tool stimulus paradigm, with target and non-target events annotated using HED. The data were recorded at 256 Hz from 32 channels. It is a MOABB-derived BIDS version intended for machine learning benchmarking of P300 speller classification.",
+  "methods_description": "EEG was recorded from 32 channels with a g.USBamp amplifier (g.tec) at 256 Hz using a standard 10-20 montage. Participants completed one session each in a laboratory P300 speller task with online feedback and a calibration-then-test design. Target and non-target stimulus events were annotated.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,22 +28,16 @@
       "term": "P300"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "speller"
     },
     {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+      "term": "event-related potentials"
     },
     {
-      "term": "visual perception"
+      "term": "machine learning"
     }
   ],
   "related_identifiers": [
@@ -87,8 +81,9 @@
     ".json",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "2ab21e62d6f9701da301184bd9280658a52c381a32fbe9347b8dffcfc1026e80"
+  "source_hash": "77e9c21af81fdade92d0a98061240faa28ed571d8022c49a676f9c915467bb51"
 }
